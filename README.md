@@ -11,8 +11,17 @@ Está separado por capas:
 
 Abre `index.html` en el navegador (doble clic). No requiere instalar nada.
 
-## Integrantes
+## Integrantes GRUPO F
 
 - Yadaicela Barragan Wesley Bolivar
 - Diego Leandro Baque Quiroz - integrante 3
 - Coyago Zambrano Joel Alejandro
+- KLEBER ISAAC ARTEAGA BERRONES
+- ROGER ADONIS BANCHON SALAS
+- DIEGO LEANDRO BAQUE QUIROZ
+- JOEL ALEJANDRO COYAGO ZAMBRANO
+- CRISTOPHER MAURICIO LOZA OROZCO
+- DAVID ALEJANDRO MACAS JIMENEZ
+- DANIEL ANDRES MARTINEZ GAMARRA
+- CARLOS ALEXANDER VALENCIA MORA
+- WESLEY BOLIVAR YADAICELA BARRAGAN
