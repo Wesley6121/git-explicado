@@ -13,6 +13,9 @@ Abre `index.html` en el navegador (doble clic). No requiere instalar nada.
 
 ## Integrantes GRUPO F
 
+- Yadaicela Barragan Wesley Bolivar
+- Diego Leandro Baque Quiroz - integrante 3
+- Coyago Zambrano Joel Alejandro
 - KLEBER ISAAC ARTEAGA BERRONES
 - ROGER ADONIS BANCHON SALAS
 - DIEGO LEANDRO BAQUE QUIROZ
