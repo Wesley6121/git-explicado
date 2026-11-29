@@ -13,4 +13,4 @@ Abre `index.html` en el navegador (doble clic). No requiere instalar nada.
 
 ## Integrantes
 
-- Escribe aquí tu nombre y tu rol
+- Yadaicela Barragan Wesley Bolivar
