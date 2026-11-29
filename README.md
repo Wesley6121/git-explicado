@@ -14,5 +14,5 @@ Abre `index.html` en el navegador (doble clic). No requiere instalar nada.
 ## Integrantes
 
 - Yadaicela Barragan Wesley Bolivar
-- Diego Leandro Baque Quiroz
+- Diego Leandro Baque Quiroz - integrante 3
 - Coyago Zambrano Joel Alejandro
