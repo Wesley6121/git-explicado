@@ -15,3 +15,4 @@ Abre `index.html` en el navegador (doble clic). No requiere instalar nada.
 
 - Yadaicela Barragan Wesley Bolivar
 - Diego Leandro Baque Quiroz
+- Coyago Zambrano Joel Alejandro
