@@ -3,7 +3,7 @@ window.LESSONS = window.LESSONS || [];
 window.LESSONS.push({
   order: 3,
   title: "Remotos y Pull Request",
-  author: "Integrante 3 (escribe tu nombre)",
+  author: "Integrante 3 (Coyago Zambrano Joel)",
   summary: "Compartir cambios con el equipo en GitHub.",
   commands: [
     { cmd: "git push origin feature/nombre", desc: "Sube tu rama a GitHub." },
